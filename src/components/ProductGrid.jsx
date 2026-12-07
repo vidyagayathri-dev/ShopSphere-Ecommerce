@@ -1,0 +1,1 @@
+import ProductCard from"./ProductCard";import{Empty}from"./States";export default function ProductGrid({products}){return products.length?<div className="grid">{products.map(p=><ProductCard key={p.id} p={p}/>)}</div>:<Empty title="No matching products" message="Try changing your search or filters."/>}
